@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Heritage — Цифрлық музей</title>
+  <style>
+    :root {
+      --navy: #0B1F3A;
+      --gold: #D4AF37;
+      --cream: #F7F2E7;
+      --white: #FFFFFF;
+      --text: #162232;
+    }
+    * { box-sizing: border-box; scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--cream);
+      color: var(--text);
+    }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: var(--navy); color: var(--white);
+      border-bottom: 2px solid var(--gold);
+      padding: 12px 24px;
+      display: flex; flex-wrap: wrap; gap: 12px;
+      align-items: center; justify-content: space-between;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--gold); }
+    nav { display: flex; flex-wrap: wrap; gap: 14px; }
+    nav a { color: var(--white); text-decoration: none; font-size: 14px; }
+    nav a:hover { color: var(--gold); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy), #15355e);
+      color: var(--white); padding: 64px 24px; text-align: center;
+    }
+    .hero h1 { margin: 0 0 12px; font-size: 36px; color: var(--gold); }
+    .hero p { max-width: 680px; margin: 0 auto 24px; line-height: 1.6; }
+    .btn {
+      display: inline-block; background: var(--gold); color: var(--navy);
+      padding: 12px 22px; border-radius: 8px; text-decoration: none; font-weight: 700; border: none; cursor: pointer;
+    }
+    main { max-width: 1040px; margin: 0 auto; padding: 36px 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--white); border-radius: 14px; padding: 20px;
+      border-top: 4px solid var(--navy); box-shadow: 0 6px 18px rgba(11,31,58,0.08);
+    }
+    .num { color: var(--gold); font-weight: 800; font-size: 13px; }
+    .card h3 { margin: 6px 0 8px; color: var(--navy); }
+    .quiz-wrap {
+      margin-top: 36px; background: var(--navy); color: var(--cream);
+      padding: 28px; border-radius: 16px; border: 1px solid var(--gold);
+    }
+    .quiz-wrap h2 { margin-top: 0; color: var(--gold); }
+    footer {
+      text-align: center; padding: 24px; background: var(--navy);
+      color: var(--cream); font-size: 14px; margin-top: 48px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">DIGITAL HERITAGE</div>
+    <nav>
+      <a href="#clothing">01. Киімдер</a>
+      <a href="#music">02. Музыка</a>
+      <a href="#traditions">03. Салт-дәстүр</a>
+      <a href="#monuments">04. Ескерткіштер</a>
+      <a href="#ornaments">05. Ою-өрнек</a>
+      <a href="#quiz">06. Тест</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Қазақ мұрасы — ұрпаққа аманат</h1>
+    <p>Өткенді цифрландыр, мұраны болашаққа жеткіз! Қазақ халқының тарихы, өнері мен дәстүріне цифрлық саяхат.</p>
+    <a class="btn" href="#quiz">Тест тапсыру</a>
+  </section>
+
+  <main>
+    <div class="grid">
+      <article id="clothing" class="card">
+        <div class="num">01</div>
+        <h3>Ұлттық киімдер</h3>
+        <p>Шапан, қамзол, сәукеле мен тақия — жас ерекшелігін, өңірлік дәстүрді және мәртебені білдіретін визуалды шежіре.</p>
+      </article>
+      <article id="music" class="card">
+        <div class="num">02</div>
+        <h3>Музыкалық мұра</h3>
+        <p>Домбыра мен қобыз үні, күй өнері мен жыр-терме — дала философиясын ұрпақтан ұрпаққа жеткізген дыбыстық архив.</p>
+      </article>
+      <article id="traditions" class="card">
+        <div class="num">03</div>
+        <h3>Салт-дәстүрлер</h3>
+        <p>Бесікке салу, тұсаукесер, беташар — отбасы мен қауымдастықты біріктіретін тәрбиелік рәсімдер.</p>
+      </article>
+      <article id="monuments" class="card">
+        <div class="num">04</div>
+        <h3>Тарихи ескерткіштер</h3>
+        <p>Таңбалы тас суреттері, Қожа Ахмет Ясауи кесенесі және Ұлытау — өркениеттің тірі куәгерлері.</p>
+      </article>
+      <article id="ornaments" class="card">
+        <div class="num">05</div>
+        <h3>Ұлттық ою-өрнектер</h3>
+        <p>Қошқармүйіз, құсмұрын, сыңарөкше — табиғат пен берекені бейнелейтін символдар.</p>
+      </article>
+    </div>
+
+    <section id="quiz" class="quiz-wrap">
+      <h2>06. Білімді тексеру</h2>
+      <div id="q-box"></div>
+      <button id="q-next" class="btn" style="margin-top:14px;">Келесі сұрақ</button>
+      <div id="q-result" style="margin-top:16px;font-weight:700;"></div>
+    </section>
+  </main>
+
+  <footer>Digital Heritage • Preserve • Explore • Share</footer>
+
+  <script>
+    const quiz = [
+      { q: "1. Қазақтың дәстүрлі шертіп ойналатын аспабы?", o: ["Қобыз", "Домбыра", "Жетіген", "Сазсырнай"], a: 1 },
+      { q: "2. Баланың алғашқы қадамына арналған дәстүр?", o: ["Бесікке салу", "Шілдехана", "Тұсаукесер", "Құдалық"], a: 2 },
+      { q: "3. Қошқармүйіз оюының негізгі мағынасы?", o: ["Күш пен береке", "Теңіз сапары", "Қала сәулеті", "Егін егу"], a: 0 },
+      { q: "4. Қожа Ахмет Ясауи кесенесі қай қалада?", o: ["Тараз", "Түркістан", "Семей", "Ақтау"], a: 1 },
+      { q: "5. Ежелгі жартас суреттері бар ескерткіш?", o: ["Бозоқ", "Таңбалы", "Сарайшық", "Отырар"], a: 1 },
+      { q: "6. Ысқымен тартылатын көне аспап?", o: ["Шаңқобыз", "Сыбызғы", "Қобыз", "Даңғыра"], a: 2 }
+    ];
+    let idx = 0, score = 0, picked = null;
+    const box = document.getElementById("q-box");
+    const btn = document.getElementById("q-next");
+    const res = document.getElementById("q-result");
+
+    function render() {
+      const item = quiz[idx];
+      picked = null;
+      box.innerHTML = `<p style="font-weight:600;">${item.q}</p>` + item.o.map((opt, i) => `
+        <label style="display:block;margin:8px 0;cursor:pointer;">
+          <input type="radio" name="opt" onchange="picked=${i}"> ${opt}
+        </label>`).join("");
+    }
+    btn.onclick = () => {
+      if (picked === null) { res.textContent = "Алдымен бір жауапты таңдаңыз."; return; }
+      res.textContent = "";
+      if (picked === quiz[idx].a) score++;
+      idx++;
+      if (idx < quiz.length) render();
+      else {
+        box.innerHTML = "";
+        btn.style.display = "none";
+        res.textContent = `Нәтиже: ${quiz.length} сұрақтың ${score}-еуіне дұрыс жауап бердіңіз!`;
+      }
+    };
+    render();
+  </script>
+</body>
+</html>
